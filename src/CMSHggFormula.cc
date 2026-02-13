@@ -1,5 +1,6 @@
 #include "../interface/CMSHggFormula.h"
 #include "RooConstVar.h"
+#include "TMath.h"
 
 CMSHggFormulaA1::CMSHggFormulaA1(const char* name, const char* title, RooAbsReal& p0, RooAbsReal& p1,
                                RooAbsReal& p2, RooAbsReal& p3, RooArgList const& terms,

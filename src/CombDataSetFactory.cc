@@ -17,7 +17,7 @@ void CombDataSetFactory::addSetBin(const char *label, RooDataHist *set) {
 
 void CombDataSetFactory::addSetAny(const char *label, RooDataHist *set) {
     if (weight_ == 0) weight_ = new RooRealVar("_weight_","",1);
-    RooDataSet *data = new RooDataSet(TString(set->GetName())+"_unbin", "", RooArgSet(*set->get(), *weight_), "_weight_");
+    RooDataSet *data = new RooDataSet(TString(set->GetName())+"_unbin", "", RooArgSet(*set->get(), *weight_));
     for (int i = 0, n = set->numEntries(); i < n; ++i) {
         const RooArgSet *entry = set->get(i);
         data->add(*entry, set->weight());
@@ -50,7 +50,7 @@ RooDataSet *CombDataSetFactory::doneUnbinned(const char *name, const char *title
             if (!data->isWeighted()) {
                 weight_->setVal(1.0);
                 data->addColumn(*weight_);
-                it->second = new RooDataSet(data->GetName(), data->GetTitle(), data, *data->get(), /*cut=*/(char*)0, weight_->GetName());
+                it->second = new RooDataSet(data->GetName(), data->GetTitle(), data, *data->get());
             }
             //std::cout << "\n\n\n========== DATASET " << it->first << " =============" << std::endl;
             //utils::printRDH(it->second);

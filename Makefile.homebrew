@@ -1,0 +1,19 @@
+# Makefile overrides for Homebrew on macOS
+# Add these to the main Makefile CCFLAGS and LIBS
+
+HOMEBREW_PREFIX := /opt/homebrew
+
+# Override the hardcoded paths
+BOOST    := $(HOMEBREW_PREFIX)/opt/boost
+EIGEN    := $(HOMEBREW_PREFIX)/opt/eigen
+GSL      := $(HOMEBREW_PREFIX)/opt/gsl
+VDT      := $(HOMEBREW_PREFIX)/opt/vdt
+
+# These are appended to CCFLAGS
+HOMEBREW_INCLUDES := -I$(HOMEBREW_PREFIX)/opt/boost/include \
+                     -I$(HOMEBREW_PREFIX)/opt/eigen/include/eigen3 \
+                     -I$(HOMEBREW_PREFIX)/opt/gsl/include
+
+# These are appended to LIBS
+HOMEBREW_LIBDIRS := -L$(HOMEBREW_PREFIX)/opt/boost/lib \
+                    -L$(HOMEBREW_PREFIX)/opt/gsl/lib

@@ -1,0 +1,122 @@
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -c src/tdrstyle.cc -o build/obj/tdrstyle.o
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/TestProposal.cc -o build/obj/TestProposal.o
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/th1fmorph.cc -o build/obj/th1fmorph.o
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/TH1Keys.cc -o build/obj/TH1Keys.o
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/ToyMCSamplerOpt.cc -o build/obj/ToyMCSamplerOpt.o
+warning: warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/utils.cc -o build/obj/utils.o
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/VBFHZZ4L_RooSpinZeroPdf_fast.cc -o build/obj/VBFHZZ4L_RooSpinZeroPdf_fast.o
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/VBFHZZ4L_RooSpinZeroPdf.cc -o build/obj/VBFHZZ4L_RooSpinZeroPdf.o
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+2 warnings generated.
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/vectorized.cc -o build/obj/vectorized.o
+warning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+In file included from src/TestProposal.cc:1:
+In file included from src/../interface/TestProposal.h:11:
+In file included from /opt/homebrew/Cellar/root/6.38.00/include/root/RooStats/ProposalFunction.h:21:
+In file included from /opt/homebrew/Cellar/root/6.38.00/include/root/RooMsgService.h:20:
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooGlobalFunc.h:44:1: warning: class 'RooRealVar' was previously declared as a struct; this is valid, but may result in linker errors under the Microsoft C++ ABI [-Wmismatched-tags]
+   44 | class RooRealVar ;
+      | ^
+src/../interface/TestProposal.h:6:8: note: previous use is here
+    6 | struct RooRealVar;
+      |        ^
+In file included from src/TestProposal.cc:1:
+In file included from src/../interface/TestProposal.h:11:
+In file included from /opt/homebrew/Cellar/root/6.38.00/include/root/RooStats/ProposalFunction.h:22:
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooRealVar.h:37:1: warning: 'RooRealVar' defined as a class here but previously declared as a struct; this is valid, but may result in linker errors under the Microsoft C++ ABI [-Wmismatched-tags]
+   37 | class RooRealVar : public RooAbsRealLValue {
+      | ^
+src/../interface/TestProposal.h:6:1: note: did you mean class here?
+    6 | struct RooRealVar;
+      | ^~~~~~
+      | class
+In file included from src/TH1Keys.cc:1:
+src/../interface/TH1Keys.h:36:25: warning: 'TH1Keys::DrawCopy' hides overloaded virtual function [-Woverloaded-virtual]
+   36 |        virtual TH1     *DrawCopy(Option_t *option="") const { dont("DrawCopy"); return 0; }
+      |                         ^
+/opt/homebrew/Cellar/root/6.38.00/include/root/TH1.h:455:21: note: hidden overloaded virtual function 'TH1::DrawCopy' declared here: different number of parameters (2 vs 1)
+  455 |    virtual TH1     *DrawCopy(Option_t *option="", const char * name_postfix = "_copy") const;
+      |                     ^
+2 warnings generated.
+clang++ -D STANDALONE -stdlib=libc++ -pthread -std=c++17 -m64 -I/opt/homebrew/Cellar/root/6.38.00/include/root -g -fPIC -O2 -pthread -pipe -Werror=main -Werror=pointer-arith -Werror=overlength-strings -Wno-vla -Werror=overflow -ftree-vectorize -Wstrict-overflow -Werror=array-bounds -Werror=format-contains-nul -Werror=type-limits -fvisibility-inlines-hidden -fno-math-errno -felide-constructors -fmessage-length=0 -Wall -Wno-non-template-friend -Wno-long-long -Wreturn-type -Wunused -Wparentheses -Wno-deprecated -Werror=return-type -Werror=missing-braces -Werror=unused-value -Werror=address -Werror=format -Werror=sign-compare -Werror=write-strings -Werror=delete-non-virtual-dtor -Werror=strict-aliasing -Werror=narrowing -Werror=unused-but-set-variable -Werror=reorder -Werror=unused-variable -Werror=conversion-null -Werror=return-local-addr -Wnon-virtual-dtor -Werror=switch -fdiagnostics-show-option -Wno-unused-local-typedefs -Wno-attributes -Wno-psabi -Wno-error=unused-variable -DBOOST_DISABLE_ASSERTS -DGNU_GCC -D_GNU_SOURCE -DBOOST_SPIRIT_THREADSAFE -DPHOENIX_THREADSAFE -I/opt/homebrew/Caskroom/miniforge/base/include/boost -I /opt/homebrew/Caskroom/miniforge/base/include/vdt -I /opt/homebrew/Caskroom/miniforge/base/include/gsl -I /opt/homebrew/Caskroom/miniforge/base/include/eigen3  -I interface -I src -I /Users/cmorgoth/HiggsAnalysis/CombinedLimit/../../ -c src/VectorizedCB.cc -o build/obj/VectorizedCB.o
+src/TH1Keys.cc:24:18: error: no matching constructor for initialization of 'RooDataSet'
+   24 |     dataset_(new RooDataSet(name, title, RooArgSet(*x_, *w_), "w")),
+      |                  ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:39:3: note: candidate constructor not viable: no known conversion from 'const char[2]' to 'const RooCmdArg' for 4th argument
+   39 |   RooDataSet(RooStringView name, RooStringView title, const RooArgSet& vars, const RooCmdArg& arg1={}, const RooCmdArg& arg2={},
+      |   ^                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:43:3: note: candidate constructor not viable: requires at most 2 arguments, but 4 were provided
+   43 |   RooDataSet(RooDataSet const & other, const char* newname=nullptr) ;
+      |   ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:36:3: note: candidate constructor not viable: requires 0 arguments, but 4 were provided
+   36 |   RooDataSet() ;
+      |   ^
+src/TH1Keys.cc:43:18: error: no matching constructor for initialization of 'RooDataSet'
+   43 |     dataset_(new RooDataSet(name, title, RooArgSet(*x_, *w_), "w")),
+      |                  ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:39:3: note: candidate constructor not viable: no known conversion from 'const char[2]' to 'const RooCmdArg' for 4th argument
+   39 |   RooDataSet(RooStringView name, RooStringView title, const RooArgSet& vars, const RooCmdArg& arg1={}, const RooCmdArg& arg2={},
+      |   ^                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:43:3: note: candidate constructor not viable: requires at most 2 arguments, but 4 were provided
+   43 |   RooDataSet(RooDataSet const & other, const char* newname=nullptr) ;
+      |   ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:36:3: note: candidate constructor not viable: requires 0 arguments, but 4 were provided
+   36 |   RooDataSet() ;
+      |   ^
+src/TH1Keys.cc:64:18: error: no matching constructor for initialization of 'RooDataSet'
+   64 |     dataswarning: unknown warning option '-Werror=format-contains-nul' [-Wunknown-warning-option]
+et_(new RooDataSet(name, title, RooArgSet(*x_, *w_), "w")),
+      |                  ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:39:3: note: candidate constructor not viable: no known conversion from 'const char[2]' to 'const RooCmdArg' for 4th argument
+   39 |   RooDataSet(RooStringView name, RooStringView title, const RooArgSet& vars, const RooCmdArg& arg1={}, const RooCmdArg& arg2={},
+      |   ^                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:43:3: note: candidate constructor not viable: requires at most 2 arguments, but 4 were provided
+   43 |   RooDataSet(RooDataSet const & other, const char* newname=nullptr) ;
+      |   ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:36:3: note: candidate constructor not viable: requires 0 arguments, but 4 were provided
+   36 |   RooDataSet() ;
+      |   ^
+warning: unknown warning option '-Wno-non-template-friend'; did you mean '-Wno-unsupported-friend'? [-Wunknown-warning-option]
+src/TH1Keys.cc:84:18: error: no matching constructor for initialization of 'RooDataSet'
+   84 |     dataset_(new RooDataSet(other.GetName(), other.GetTitle(), RooArgSet(*x_, *w_), "w")),
+      |                  ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:39:3: note: candidate constructor not viable: no known conversion from 'const char[2]' to 'const RooCmdArg' for 4th argument
+   39 |   RooDataSet(RooStringView name, RooStringView title, const RooArgSet& vars, const RooCmdArg& arg1={}, const RooCmdArg& arg2={},
+      |   ^                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:43:3: note: candidate constructor not viable: requires at most 2 arguments, but 4 were provided
+   43 |   RooDataSet(RooDataSet const & other, const char* newname=nullptr) ;
+      |   ^          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/homebrew/Cellar/root/6.38.00/include/root/RooDataSet.h:36:3: note: candidate constructor not viable: requires 0 arguments, but 4 were provided
+   36 |   RooDataSet() ;
+      |   ^
+3 warnings and 4 errors generated.
+make: *** [build/obj/TH1Keys.o] Error 1
+make: *** Waiting for unfinished jobs....
+In file included from src/utils.cc:3:
+src/../interface/CascadeMinimizer.h:12:10: fatal error: 'boost/program_options.hpp' file not found
+   12 | #include <boost/program_options.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+2 warnings and 1 error generated.
+make: *** [build/obj/utils.o] Error 1
+4 warnings generated.
+2 warnings generated.
+2 warnings generated.
+2 warnings generated.
+2 warnings generated.

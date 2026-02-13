@@ -42,7 +42,7 @@
 #include <RooWorkspace.h>
 #include <RooCategory.h>
 
-#include <RooStats/HLFactory.h>
+// #include <RooStats/HLFactory.h>  // Not available in ROOT 6.38
 #include <RooStats/RooStatsUtils.h>
 #include <RooStats/ModelConfig.h>
 
@@ -357,7 +357,7 @@ void Combine::run(TString hlfFile, const std::string &dataset, double &limit, do
   if (verbose <= 2) RooMsgService::instance().setGlobalKillBelow(RooFit::ERROR);
   // Load the model, but going in a temporary directory to avoid polluting the current one with garbage from 'cexpr'
   RooWorkspace *w = 0; RooStats::ModelConfig *mc = 0, *mc_bonly = 0;
-  std::unique_ptr<RooStats::HLFactory> hlf(nullptr);
+  // std::unique_ptr<RooStats::HLFactory> hlf(nullptr);  // Not available in ROOT 6.38
 
   if (isBinary) {
     TFile *fIn = TFile::Open(fileToLoad); 
@@ -486,12 +486,12 @@ void Combine::run(TString hlfFile, const std::string &dataset, double &limit, do
     std::cerr << "HLF not validated" << std::endl;
     assert(0);
     
-    hlf.reset(new RooStats::HLFactory("factory", fileToLoad));
-    w = hlf->GetWs();
-    if (w == 0) {
-        std::cerr << "Could not read HLF from file " <<  (hlfFile[0] == '/' ? hlfFile : pwd+"/"+hlfFile) << std::endl;
-        return;
-    }
+    // hlf.reset(new RooStats::HLFactory("factory", fileToLoad));  // Not available in ROOT 6.38
+    // w = hlf->GetWs();
+    // if (w == 0) {
+    //     std::cerr << "Could not read HLF from file " <<  (hlfFile[0] == '/' ? hlfFile : pwd+"/"+hlfFile) << std::endl;
+    //     return;
+    // }
     RooRealVar *MH = w->var("MH");
     if (MH==0) {
       std::cerr << "Could not find MH var in workspace '" << workspaceName_ << "' in file " << fileToLoad << std::endl;

@@ -482,7 +482,7 @@ void utils::copyAttributes(const RooAbsArg &from, RooAbsArg &to) {
 void utils::guessChannelMode(RooSimultaneous &simPdf, RooAbsData &simData, bool verbose) 
 {
     RooAbsCategoryLValue &cat = const_cast<RooAbsCategoryLValue &>(simPdf.indexCat());
-    TList *split = simData.split(cat, kTRUE);
+    auto split = simData.split(cat, kTRUE);
     for (int i = 0, n = cat.numBins((const char *)0); i < n; ++i) {
         cat.setBin(i);
         RooAbsPdf *pdf = simPdf.getPdf(cat.getLabel());
@@ -586,9 +586,8 @@ utils::makePlots(const RooAbsPdf &pdf, const RooAbsData &data, const char *signa
     if (id == typeid(RooSimultaneous) || id == typeid(RooSimultaneousOpt)) {
         const RooSimultaneous *sim  = dynamic_cast<const RooSimultaneous *>(&pdf);
         const RooAbsCategoryLValue &cat = (RooAbsCategoryLValue &) sim->indexCat();
-        TList *datasets = data.split(cat, true);
-        TIter next(datasets);
-        for (RooAbsData *ds = (RooAbsData *) next(); ds != 0; ds = (RooAbsData *) next()) {
+        auto datasets = data.split(cat, true);
+        for (auto& ds : datasets) {
             RooAbsPdf *pdfi  = sim->getPdf(ds->GetName());
             std::unique_ptr<RooArgSet> obs(pdfi->getObservables(ds));
             if (obs->getSize() == 0) break;

@@ -128,7 +128,7 @@ bool GoodnessOfFit::runSaturatedModel(RooWorkspace *w, RooStats::ModelConfig *mc
   RooSimultaneous *sim = dynamic_cast<RooSimultaneous *>(obsOnlyPdf);
   if (sim) {
       RooAbsCategoryLValue *cat = (RooAbsCategoryLValue *) sim->indexCat().Clone();
-      std::unique_ptr<TList> datasets(data.split(*cat, true));
+      auto datasets = data.split(*cat, true);
       int nbins = cat->numBins((const char *)0);
       RooArgSet newPdfs;
       TString satname = TString::Format("%s_saturated", sim->GetName());
@@ -257,18 +257,18 @@ bool GoodnessOfFit::runKSandAD(RooWorkspace *w, RooStats::ModelConfig *mc_s, Roo
 
   // now check if we have categories to deal with
   if (binNames_.size()) {
-    RooAbsCategoryLValue const &cat = sim->indexCat();    
+    RooAbsCategoryLValue const &cat = sim->indexCat();
     // Split the data using the option "true" to include empty datasets
-    std::unique_ptr<TList> datasets(data.split(cat, true));
-    
+    auto datasets = data.split(cat, true);
+
     // Number of categories should always equal the number of datasets
-    if (datasets->GetSize() != int(binNames_.size())) {
+    if ((int)datasets.size() != int(binNames_.size())) {
       throw std::runtime_error(
           "Numbers of categories and datasets do not match");
     }
 
     for (unsigned i = 0; i < binNames_.size(); i++) {
-      RooAbsData *cat_data = dynamic_cast<RooAbsData *>(datasets->At(i));
+      RooAbsData *cat_data = datasets[i].get();
       RooAbsPdf *cat_pdf = sim->getPdf(binNames_[i].c_str());
       std::unique_ptr<RooArgSet> observables(cat_pdf->getObservables(cat_data));
       if (observables->getSize() > 1) {
